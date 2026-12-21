@@ -3,7 +3,7 @@
 
 package:
   name: r-pdsce
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3bd156dae3ed7d3a88e21e8798c894f2021922e5a6e18b54bddb31ba6d26beaa
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
